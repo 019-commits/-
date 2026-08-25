@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "postId": 1341,
+  "postUrl": "https://t.me/LoyaltySwift/1341",
+  "postDate": "2026-08-25T00:05:50+00:00",
+  "updatedAt": "2026-08-25T16:39:42.461Z",
+  "rates": {
+    "USD": 87.6,
+    "USD_IDUBID": 89,
+    "JPY_SWIFT": 55.5,
+    "JPY_INTERNAL": 55.5,
+    "JPY_AFA_CASH": null,
+    "JPY_AFA_QR": null,
+    "KRW": 63.7,
+    "AED": null,
+    "CNY": 13.3,
+    "THB": 2.72
+  }
+}

@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: loyaltyswift-rates
+    runtime: docker
+
+    plan: starter
+
+    healthCheckPath: /health
+
+    envVars:
+      - key: NODE_ENV
+        value: production
+
+      - key: TESSERACT_PATH
+        value: /usr/bin/tesseract
+
+      - key: DATA_DIR
+        value: /var/data
+
+    disk:
+      name: loyaltyswift-data
+      mountPath: /var/data
+      sizeGB: 1
